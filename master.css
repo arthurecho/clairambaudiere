@@ -1,0 +1,794 @@
+ul li {
+  display: inline-flex;
+  font-size: 12px;
+}
+
+@font-face {
+  font-family: 'Bespoke';
+  src: url('Bespoke/Bespoke.eot');
+  src: url('Bespoke/Bespoke.eot?#iefix') format('embedded-opentype'), url('Bespoke/Bespoke.woff') format('woff'), url('Bespoke/Bespoke.ttf') format('truetype'), url('Bespoke/Bespoke.svg#Bespoke-1nrFH_oD7A') format('svg');
+}
+@font-face {
+  font-family: 'pantographregular';
+  src: url('Bespoke/pantograph-webfont.woff2') format('woff2'), url('Bespoke/pantograph-webfont.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  font-family: 'Bespoke';
+  font-size: 16px;
+  overflow: auto;
+  overflow-x: hidden;
+  margin: 0 0 0 0;
+}
+#menumenu {
+  z-index: 9999;
+  position: fixed;
+  width: 100%;
+  top: 0px;
+  margin-top: 0px;
+}
+#example-menu {
+  background-color: #FF4902;
+
+}
+#produit {
+  padding-top: 40px;
+  position: relative;
+  padding-bottom: 40px;
+  background: url(img/bgvert.png);
+}
+#game {
+  padding-top: 40px;
+  position: relative;
+  padding-bottom: 40px;
+  background: url(img/quadrillage_gris.png);
+  border-bottom: 2px solid grey;
+  border-right: 2px solid grey;
+}
+#example-menu a {
+  color: white;
+  height: 38px;
+}
+.title-bar {
+  background-color: #FF4902;
+}
+#descriptproduit {
+  border: 2px solid black;
+  font-size: 14px;
+  padding-left: 3px;
+  background-color: white;
+  position: relative;
+}
+table {
+  line-height: 38px;
+  background-color: white;
+}
+tr {
+  text-align: center;
+  background-color: white;
+  line-height: 18px;
+}
+td {
+  line-height: 18px;
+  background-color: white;
+}
+#descriptproduit p {
+  text-align: center;
+}
+#caissettes {
+  background-color: padding-top: 40px;
+  padding-bottom: 40px;
+  padding-top: 40px;
+}
+#caissette {
+  border: 2Px solid grey;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+#titrecolumn {
+  border: 2Px solid grey;
+  border-left: 0px;
+  margin-top: 8px;
+  color: white;
+  font-size: 20px;
+  text-align: left;
+  background-color: #808080;
+  padding-top: 10px;
+}
+#espacecaissettegauche {
+  border: 0px solid red;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+#espacecaissettedroite {
+  border: 0px solid red;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+#descriptcaissette {
+  line-height: 28px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 10px;
+  padding-right: 30px;
+  border-left: 2px solid orange;
+  border-bottom: 2px solid orange;
+  border-right: 2px solid orange;
+  background-color: white;
+}
+#prixcaissette {
+  border: 2Px solid orange;
+  border-top: 0px;
+  border-left: 0px;
+  text-align: left;
+  color: black;
+  padding-top: 12px;
+  background-color: #C1C1C1;
+}
+#titrecolumn p {
+  margin-left: -10px;
+  font-size: 16px;
+}
+#prixcaissette p {
+  margin-left: -10px;
+  font-size: 16px;
+  color: black;
+}
+#titrecaissette {
+  border: 2Px solid #808080;
+  margin-top: 8px;
+  background-color: white;
+  padding-top: 12px;
+  padding-bottom: 10Px;
+}
+#titrecaissetteviande {
+  border: 2Px solid red;
+  border-top-left-radius: 10px;
+  border-bottom: 0px;
+  border-right: 0px;
+  background-color: white;
+  margin-top: 8px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+#titrecolumnviande {
+  border: 2Px solid red;
+  margin-top: 8px;
+  COLOR: WHITE;
+  border-top-right-radius: 10px;
+  background-color: red;
+  border-bottom: 0px;
+  font-size: 14px;
+  background-color: red;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+#titrecolumnviande p {
+  font-size: 16px;
+  margin-left: -10px;
+}
+#descriptcaissetteviande {
+  border: 2Px solid red;
+  border-bottom: 0px;
+  border-right: 0px;
+  padding-top: 10PX;
+  padding-right: 20PX;
+  padding-bottom: 5PX;
+  background-color: white;
+}
+#prixcaissetteviande {
+  border: 2Px solid red;
+  border-bottom: 0px;
+  color: white;
+  padding-top: 10PX;
+  padding-bottom: 10PX;
+  background-color: #ff9999;
+}
+#prixcaissetteviande p {
+  font-size: 16px;
+  margin-left: -10px;
+}
+#traiteur {
+  background-color: ;
+  margin-top: 40px;
+  padding-bottom: 40px;
+}
+#traiteur a{color:black;}
+#contact a{color:black;}
+#contact {
+  background-color: #fff5a9;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+#traiteurdroit {
+  background-color: #ffe1f4;
+}
+#traiteurgauche {
+  background-color: white;
+  padding-left: 55px;
+  padding-bottom: 55px;
+  padding-right: 55px;
+  color: #ff4b02;
+  text-align: center;
+}
+#descriptraiteur {
+  border-right: 1px solid black;
+}
+#descriptraiteur i {
+  font-size: 12px;
+}
+#prixtraiteur a {
+  margin-left: -10px;
+}
+#bgrose {
+  background: url('img/bgrose.png');
+}
+#titre {
+  font-family: 'pantographregular';
+  font-size: 45px;
+  color: white;
+  background-color: #FF4902;
+  border-radius: 22px;
+  text-align: center;
+  line-height: 44px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 60px;
+  margin-top: 85px;
+}
+#marchecontact {
+  background-color: white;
+  padding-top: 42px;
+  padding-left: 42px;
+}
+#marchecontact:hover {
+  text-decoration: underline;
+  background-color: red;
+}
+#firstrowcontact {
+  padding-top: 22px;
+  padding-bottom: 22px;
+  border: 2px solid black;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#rowmarche {
+  text-align: center;
+  border: 1px solid black;
+  border-top: 0px;
+  line-height: 40px;
+}
+#papiermap {
+  background-color: yellow;
+  border: 2Px solid black;
+  border-right: 2Pxsolid black;
+  padding-top: 42px;
+  padding-bottom: 42px;
+  text-align: center;
+}
+#weekday {
+  background-color: yellow;
+  padding-top: 18px;
+  padding-bottom: 2px;
+}
+#lieu {
+  background-color: #d9ffdf;
+  padding-top: 18px;
+  padding-bottom: 12px;
+}
+#lieu i {
+  font-size: 12px;
+}
+#find {
+  color: red;
+  background-color: #d9ffdf;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+#find a {
+  color: black;
+}
+#find a:hover {
+  color: yellow;
+}
+#infomarche {
+  margin-top: 20px;
+}
+#infomarcheright {
+  margin-top: 20px;
+}
+#secondrowcontact {
+  padding-top: 22px;
+  border: 2px solid black;
+  padding-bottom: 22px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#secondrowblank {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#secondrow {
+  margin-left: 10px;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
+  margin-right: 10px;
+}
+#secondrowadresse {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+#infocommande {
+  border: 2px solid black;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  padding-left: 14px;
+  margin-top: 12px;
+  text-align: center;
+  background-color: yellow;
+}
+#produit {
+  z-index: -30;
+}
+.cochonne {
+  border: 2px solid red;
+  position: fixed;
+}
+#presentation {
+  background: url(img/quadrillagebg.png);
+  border-bottom: 2px solid red;
+  padding-bottom: 60px;
+  padding-top: 0px;
+  margin-top: 0px;
+  border-right: 2px solid red;
+  top: 0px;
+}
+#green {
+  border: 2px solid #3bd213;
+  background-color: white;
+}
+.test {
+  margin-left: 15px;
+  margin-right: 15px;
+}
+#Apresentation {
+  padding-top: 20px;
+  border-bottom: 0px;
+  text-align: center;
+}
+#Bpresentation {
+  background-color: white;
+  text-align: justify;
+}
+#Cpresentation {
+  text-align: justify;
+}
+#Dpresentation {
+  background-color: white;
+  border-top: 2px dotted #3bd213;
+  padding-top: 12px;
+  text-align: center;
+}
+#adresse {
+  border: 2px solid red;
+  border-radius: 50%;
+  text-align: center;
+  color: white;
+  padding-top: 50px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 20px;
+  background-color: #FF4902;
+  padding-bottom: 50px;
+}
+#adresse a {
+  color: white;
+  line-height: 2px;
+}
+#titreadresse {
+  color: white;
+  line-height: 22px;
+  font-size: 26px;
+  font-family: 'pantographregular';
+}
+#cochonpouce {
+  border: 0px solid white;
+  position: fixed;
+  top: 760px;
+  right: 100px;
+  z-index: -2;
+}
+#cochonquicourt {
+  border: 0px solid red;
+  position: relative;
+}
+.emplacement {
+  height: 40px;
+  border: 0px solid blue;
+}
+.title-bar {
+  background-color: #FF4902;
+}
+#descriptproduit {
+  border: 2px solid black;
+  font-size: 14px;
+  padding-left: 3px;
+  background-color: white;
+  position: relative;
+}
+table {
+  line-height: 38px;
+  background-color: white;
+}
+tr {
+  text-align: center;
+  background-color: white;
+  line-height: 18px;
+}
+td {
+  line-height: 18px;
+  background-color: white;
+}
+#descriptproduit p {
+  text-align: center;
+}
+#caissettes {
+  background-color: padding-top: 40px;
+  padding-bottom: 40px;
+  padding-top: 40px;
+}
+#caissette {
+  border: 2Px solid grey;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+#titrecolumn {
+  border: 2Px solid grey;
+  border-left: 0px;
+  margin-top: 8px;
+  color: white;
+  font-size: 20px;
+  text-align: left;
+  background-color: #808080;
+  padding-top: 10px;
+}
+#espacecaissettegauche {
+  border: 0px solid red;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+#espacecaissettedroite {
+  border: 0px solid red;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+#descriptcaissette {
+  line-height: 28px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 10px;
+  padding-right: 30px;
+  border-left: 2px solid orange;
+  border-bottom: 2px solid orange;
+  border-right: 2px solid orange;
+  background-color: white;
+}
+#prixcaissette {
+  border: 2Px solid orange;
+  border-top: 0px;
+  border-left: 0px;
+  text-align: left;
+  color: black;
+  padding-top: 12px;
+  background-color: #C1C1C1;
+}
+#titrecolumn p {
+  margin-left: -10px;
+  font-size: 16px;
+}
+#prixcaissette p {
+  margin-left: -10px;
+  font-size: 16px;
+  color: black;
+}
+#titrecaissette {
+  border: 2Px solid #808080;
+  margin-top: 8px;
+  background-color: white;
+  padding-top: 12px;
+  padding-bottom: 10Px;
+}
+#titrecaissetteviande {
+  border: 2Px solid red;
+  border-top-left-radius: 10px;
+  border-bottom: 0px;
+  border-right: 0px;
+  background-color: white;
+  margin-top: 8px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+#titrecolumnviande {
+  border: 2Px solid red;
+  margin-top: 8px;
+  COLOR: WHITE;
+  border-top-right-radius: 10px;
+  background-color: red;
+  border-bottom: 0px;
+  font-size: 14px;
+  background-color: red;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+#titrecolumnviande p {
+  font-size: 16px;
+  margin-left: -10px;
+}
+#descriptcaissetteviande {
+  border: 2Px solid red;
+  border-bottom: 0px;
+  border-right: 0px;
+  padding-top: 10PX;
+  padding-right: 20PX;
+  padding-bottom: 5PX;
+  background-color: white;
+}
+#prixcaissetteviande {
+  border: 2Px solid red;
+  border-bottom: 0px;
+  color: white;
+  padding-top: 10PX;
+  padding-bottom: 10PX;
+  background-color: #ff9999;
+}
+#prixcaissetteviande p {
+  font-size: 16px;
+  margin-left: -10px;
+}
+#traiteur {
+  background-color: ;
+  padding-top: 00px;
+  padding-bottom: 40px;
+}
+#contact {
+  background-color: #fff5a9;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+#traiteurdroit {
+  background-color: #ffe1f4;
+}
+#traiteurgauche {
+  background-color: white;
+  padding-left: 55px;
+  padding-bottom: 55px;
+  padding-right: 55px;
+  color: #ff4b02;
+  text-align: center;
+}
+#descriptraiteur {
+  border-right: 1px solid black;
+}
+#descriptraiteur i {
+  font-size: 12px;
+}
+#prixtraiteur a {
+  margin-left: -10px;
+}
+#bgrose {
+  background: url('img/bgrose.png');
+}
+#titre {
+  font-family: 'pantographregular';
+  font-size: 45px;
+  color: white;
+  background-color: #FF4902;
+  border-radius: 22px;
+  text-align: center;
+  line-height: 44px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 60px;
+  margin-top: 85px;
+}
+#marchecontact {
+  background-color: white;
+  padding-top: 42px;
+  padding-left: 42px;
+}
+#marchecontact:hover {
+  text-decoration: underline;
+  background-color: red;
+}
+#firstrowcontact {
+  padding-top: 22px;
+  padding-bottom: 22px;
+  border: 2px solid black;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#rowmarche {
+  text-align: center;
+  border: 1px solid black;
+  border-top: 0px;
+  line-height: 40px;
+}
+#papiermap {
+  background-color: yellow;
+  border: 2Px solid black;
+  border-right: 2Pxsolid black;
+  padding-top: 42px;
+  padding-bottom: 42px;
+  text-align: center;
+}
+#weekday {
+  background-color: yellow;
+  padding-top: 18px;
+  padding-bottom: 2px;
+}
+#lieu {
+  background-color: #d9ffdf;
+  padding-top: 18px;
+  padding-bottom: 12px;
+}
+#lieu i {
+  font-size: 12px;
+}
+#find {
+  color: red;
+  background-color: #d9ffdf;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+#find a {
+  color: black;
+}
+#find a:hover {
+  color: yellow;
+}
+#infomarche {
+  margin-top: 20px;
+}
+#infomarcheright {
+  margin-top: 20px;
+}
+#secondrowcontact {
+  padding-top: 22px;
+  border: 2px solid black;
+  padding-bottom: 22px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#secondrowblank {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#secondrow {
+  margin-left: 10px;
+  border-left: 2px solid black;
+  border-right: 2px solid black;
+  margin-right: 10px;
+}
+#secondrowadresse {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+#infocommande {
+  border: 2px solid black;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  padding-left: 14px;
+  margin-top: 12px;
+  text-align: center;
+  background-color: yellow;
+}
+#produit {
+  z-index: -30;
+}
+.cochonne {
+  border: 2px solid red;
+  position: fixed;
+}
+#presentation {
+  background: url(/web/20231014231703im_/https://clairambaudiere.fr/img/quadrillagebg.png);
+  border-bottom: 2px solid red;
+  padding-bottom: 60px;
+  padding-top: 0px;
+  margin-top: 0px;
+  border-right: 2px solid red;
+  top: 0px;
+}
+#green {
+  border: 2px solid #3bd213;
+  background-color: white;
+}
+.test {
+  margin-left: 15px;
+  margin-right: 15px;
+}
+#Apresentation {
+  padding-top: 20px;
+  border-bottom: 0px;
+  text-align: center;
+}
+#Bpresentation {
+  background-color: white;
+  text-align: justify;
+}
+#Cpresentation {
+  text-align: justify;
+}
+#Dpresentation {
+  background-color: white;
+  border-top: 2px dotted #3bd213;
+  padding-top: 12px;
+  text-align: center;
+}
+#adresse {
+  border: 2px solid red;
+  border-radius: 50%;
+  text-align: center;
+  color: white;
+  padding-top: 50px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 20px;
+  background-color: #FF4902;
+  padding-bottom: 50px;
+}
+#adresse a {
+  color: white;
+  line-height: 2px;
+}
+#titreadresse {
+  color: white;
+  line-height: 22px;
+  font-size: 26px;
+  font-family: 'pantographregular';
+}
+#cochonpouce {
+  border: 0px solid white;
+  position: fixed;
+  top: 760px;
+  right: 100px;
+  z-index: -2;
+}
+#cochonquicourt {
+  border: 0px solid red;
+  position: relative;
+}
+.emplacement {
+  height: 40px;
+  border: 0px solid blue;
+}
+#insert {
+  background-color: #d9ffdf;
+  text-align: center;
+  border-left:1px dotted black;  border-top: 1px solid black;padding-bottom: 25px;padding-top: 25px;
+}
+#borderinsert {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  border-top: 1px solid black;
+  border-right: 1px dotted black;
+}
+@media only screen and (max-width: 1025px) {
+  #insert {}
+}
+#insert a {
+  text-decoration: underline;
+  color: red;
+}
+#insert a:hover {
+  text-decoration: none;
+  color: black;
+}

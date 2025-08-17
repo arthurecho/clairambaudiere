@@ -1,0 +1,181 @@
+ #prsvg {
+   border: 2px solid red;
+   border-radius: 20px;
+   background-color: white;
+ }
+ svg {
+   border: 0px solid red;
+   max-width: 100%;
+ }
+ #svg-container {
+   display: inline-block;
+   position: relative;
+   width: 100%;
+   padding-bottom: 60%;
+   vertical-align: middle;
+   overflow: hidden;
+ }
+ .svg-content {
+   border: 0px solid black;
+   display: inline-block;
+   position: absolute;
+   top: 0;
+   left: 0;
+ }
+ #centremoica {
+   border: 0px solid red;
+   height: 320px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+ .infojambon {
+   position: absolute;
+   height: 320px;
+   text-align: center;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 20px 20px 20px 20px;
+   margin-bottom: 20px;
+ }
+ .infotete {
+   position: absolute;
+   text-align: center;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 20px 20px 20px 20px;
+   margin-bottom: 20px;
+ }
+ .infoepaule {
+   position: absolute;
+   text-align: center;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infopalette {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infojarretarriere {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infopointedefilet {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infoechine {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infojarretavant {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infogorge {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infonoixdejambon {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infotripes {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infofoie {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infofiletmignon {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infofilet {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infoplatdecote {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infopoitrine {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infocarre {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .infopied {
+   text-align: center;
+   position: absolute;
+   background-color: white;
+   border: 2px solid red;
+   border-radius: 20px;
+   padding: 10px 10px 10px 10px;
+ }
+ .hidden {
+   visibility: hidden;
+ }
